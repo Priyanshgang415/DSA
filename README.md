@@ -5,10 +5,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Priyanshgang415/DSA/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/Priyanshgang415/DSA/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Priyanshgang415/DSA/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/Priyanshgang415/DSA/tree/master/0268-missing-number) |
 ## Enumeration
 |  |
 | ------- |
@@ -29,4 +31,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Priyanshgang415/DSA/tree/master/0204-count-primes) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Priyanshgang415/DSA/tree/master/0268-missing-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Priyanshgang415/DSA/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Priyanshgang415/DSA/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Priyanshgang415/DSA/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
